@@ -9,3 +9,4 @@
 - [x] **Quote and footer.** Create the “Tete’s Favorite Quote” panel and match the reference footer composition, spacing, and decorative treatment.
 - [x] **Reference visual system.** Apply the reference’s cream-and-warm-neutral palette, handwritten-style typography, rounded cards, paw prints, cat doodles, photo treatments, and scrapbook textures consistently across the page.
 - [x] **Responsive page.** Ensure the full page adapts cleanly across desktop, tablet, and mobile while preserving the reference’s visual hierarchy and usable interactions.
+- [x] **Local photo files.** Transfer all six unique cat photos into `client/public/images` and update site references to use the local files.
